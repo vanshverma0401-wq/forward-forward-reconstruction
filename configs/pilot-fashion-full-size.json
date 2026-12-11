@@ -1,0 +1,15 @@
+{
+  "purpose": "validation_only_pilot",
+  "dataset": "fashion_mnist",
+  "arms": ["ff_matched", "amsga", "amsga_local"],
+  "seeds": [9001],
+  "hidden_sizes": [700, 700, 600],
+  "epochs": 3,
+  "lr": 0.05,
+  "threshold": 2.5,
+  "batch_size": 50000,
+  "train_limit": 50000,
+  "validation_limit": 256,
+  "device": "mps",
+  "evaluation_batch_size": 128
+}

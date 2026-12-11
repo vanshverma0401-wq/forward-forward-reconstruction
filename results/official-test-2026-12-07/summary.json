@@ -1,0 +1,351 @@
+{
+  "contrasts": [
+    {
+      "baseline": "ff_matched",
+      "confidence": 0.975,
+      "critical_t": 3.4954059325164417,
+      "dataset": "fashion_mnist",
+      "differences_pp": [
+        0.33999999999999586,
+        -7.789999999999997,
+        -0.46000000000000485,
+        -4.149999999999999,
+        -1.419999999999999
+      ],
+      "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+      "interval_pp": [
+        -7.875108893605167,
+        2.4831088936051655
+      ],
+      "interval_status": "approximate",
+      "max_difference_pp": 0.33999999999999586,
+      "mean_difference_pp": -2.6960000000000006,
+      "method": "amsga",
+      "min_difference_pp": -7.789999999999997,
+      "role": "primary",
+      "sd_difference_pp": 3.313160122903809,
+      "seed_count": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_observed_seed_variance": false
+    },
+    {
+      "baseline": "ff_matched",
+      "confidence": 0.975,
+      "critical_t": 3.4954059325164417,
+      "dataset": "mnist",
+      "differences_pp": [
+        -2.4699999999999944,
+        -4.11999999999999,
+        -3.720000000000001,
+        -3.0999999999999917,
+        -3.1399999999999983
+      ],
+      "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+      "interval_pp": [
+        -4.2995147858492615,
+        -2.320485214150729
+      ],
+      "interval_status": "approximate",
+      "max_difference_pp": -2.4699999999999944,
+      "mean_difference_pp": -3.309999999999995,
+      "method": "amsga",
+      "min_difference_pp": -4.11999999999999,
+      "role": "primary",
+      "sd_difference_pp": 0.6330086887239381,
+      "seed_count": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_observed_seed_variance": false
+    },
+    {
+      "baseline": "amsga_local",
+      "confidence": 0.95,
+      "critical_t": 2.7764451051977934,
+      "dataset": "fashion_mnist",
+      "differences_pp": [
+        -3.0000000000000027,
+        -9.27,
+        -3.4299999999999997,
+        -4.800000000000004,
+        -2.6000000000000023
+      ],
+      "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+      "interval_pp": [
+        -8.007706775336759,
+        -1.2322932246632452
+      ],
+      "interval_status": "approximate",
+      "max_difference_pp": -2.6000000000000023,
+      "mean_difference_pp": -4.620000000000002,
+      "method": "amsga",
+      "min_difference_pp": -9.27,
+      "role": "secondary_descriptive",
+      "sd_difference_pp": 2.728360313448353,
+      "seed_count": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_observed_seed_variance": false
+    },
+    {
+      "baseline": "amsga_local",
+      "confidence": 0.95,
+      "critical_t": 2.7764451051977934,
+      "dataset": "mnist",
+      "differences_pp": [
+        -4.8799999999999955,
+        -5.769999999999998,
+        -5.969999999999997,
+        -5.44,
+        -5.730000000000002
+      ],
+      "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+      "interval_pp": [
+        -6.084017291133678,
+        -5.031982708866318
+      ],
+      "interval_status": "approximate",
+      "max_difference_pp": -4.8799999999999955,
+      "mean_difference_pp": -5.557999999999998,
+      "method": "amsga",
+      "min_difference_pp": -5.969999999999997,
+      "role": "secondary_descriptive",
+      "sd_difference_pp": 0.4236389972606404,
+      "seed_count": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_observed_seed_variance": false
+    },
+    {
+      "baseline": "ff_matched",
+      "confidence": 0.95,
+      "critical_t": 2.7764451051977934,
+      "dataset": "mnist",
+      "differences_pp": [
+        2.410000000000001,
+        1.650000000000007,
+        2.2499999999999964,
+        2.3400000000000087,
+        2.5900000000000034
+      ],
+      "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+      "interval_pp": [
+        1.8049503436878602,
+        2.6910496563121464
+      ],
+      "interval_status": "approximate",
+      "max_difference_pp": 2.5900000000000034,
+      "mean_difference_pp": 2.2480000000000033,
+      "method": "amsga_local",
+      "min_difference_pp": 1.650000000000007,
+      "role": "validation_led_follow_up",
+      "sd_difference_pp": 0.3568192819901959,
+      "seed_count": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_observed_seed_variance": false
+    },
+    {
+      "baseline": "ff_matched",
+      "confidence": 0.95,
+      "critical_t": 2.7764451051977934,
+      "dataset": "fashion_mnist",
+      "differences_pp": [
+        3.3399999999999985,
+        1.4800000000000035,
+        2.969999999999995,
+        0.6500000000000061,
+        1.1800000000000033
+      ],
+      "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+      "interval_pp": [
+        0.47160868479291373,
+        3.376391315207089
+      ],
+      "interval_status": "approximate",
+      "max_difference_pp": 3.3399999999999985,
+      "mean_difference_pp": 1.9240000000000013,
+      "method": "amsga_local",
+      "min_difference_pp": 0.6500000000000061,
+      "role": "validation_led_follow_up",
+      "sd_difference_pp": 1.1697136401701018,
+      "seed_count": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_observed_seed_variance": false
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "mnist",
+      "local_ties": 0,
+      "local_vs_matched": {
+        "confidence": 0.95,
+        "critical_t": 2.7764451051977934,
+        "differences_pp": [
+          2.410000000000001,
+          1.650000000000007,
+          2.2499999999999964,
+          2.3400000000000087,
+          2.5900000000000034
+        ],
+        "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+        "interval_pp": [
+          1.8049503436878602,
+          2.6910496563121464
+        ],
+        "interval_status": "approximate",
+        "max_difference_pp": 2.5900000000000034,
+        "mean_difference_pp": 2.2480000000000033,
+        "min_difference_pp": 1.650000000000007,
+        "sd_difference_pp": 0.3568192819901959,
+        "seed_count": 5,
+        "zero_observed_seed_variance": false
+      },
+      "local_wins": 5,
+      "mean_accuracy_percent": {
+        "amsga": 87.194,
+        "amsga_local": 92.752,
+        "ff_matched": 90.50399999999999
+      },
+      "seed_accuracies": {
+        "amsga": [
+          0.879,
+          0.8675,
+          0.8676,
+          0.8746,
+          0.871
+        ],
+        "amsga_local": [
+          0.9278,
+          0.9252,
+          0.9273,
+          0.929,
+          0.9283
+        ],
+        "ff_matched": [
+          0.9037,
+          0.9087,
+          0.9048,
+          0.9056,
+          0.9024
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_count_per_fit": 10000
+    },
+    {
+      "dataset": "fashion_mnist",
+      "local_ties": 0,
+      "local_vs_matched": {
+        "confidence": 0.95,
+        "critical_t": 2.7764451051977934,
+        "differences_pp": [
+          3.3399999999999985,
+          1.4800000000000035,
+          2.969999999999995,
+          0.6500000000000061,
+          1.1800000000000033
+        ],
+        "interval_assumption": "approximately_normal_independent_paired_seed_differences",
+        "interval_pp": [
+          0.47160868479291373,
+          3.376391315207089
+        ],
+        "interval_status": "approximate",
+        "max_difference_pp": 3.3399999999999985,
+        "mean_difference_pp": 1.9240000000000013,
+        "min_difference_pp": 0.6500000000000061,
+        "sd_difference_pp": 1.1697136401701018,
+        "seed_count": 5,
+        "zero_observed_seed_variance": false
+      },
+      "local_wins": 5,
+      "mean_accuracy_percent": {
+        "amsga": 78.866,
+        "amsga_local": 83.48600000000002,
+        "ff_matched": 81.562
+      },
+      "seed_accuracies": {
+        "amsga": [
+          0.8036,
+          0.7446,
+          0.8005,
+          0.7854,
+          0.8092
+        ],
+        "amsga_local": [
+          0.8336,
+          0.8373,
+          0.8348,
+          0.8334,
+          0.8352
+        ],
+        "ff_matched": [
+          0.8002,
+          0.8225,
+          0.8051,
+          0.8269,
+          0.8234
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_count_per_fit": 10000
+    }
+  ],
+  "evaluation_kind": "official",
+  "release_scope": "Derived numerical records only. Weights, raw images and per-image arrays omitted. Original-cohort checkpoint replay is not bundled.",
+  "schema": "ff-study-public-summary-v1",
+  "scored_checkpoints": 30,
+  "scoring_device": "mps",
+  "source_artifact_sha256": {
+    "local_vs_matched.json": "32045fe805dda4f3ab6e207630fc0d66e2254edd9cd993a429c4a8e7456f6f5d",
+    "prescore.json": "5cfd8a6d44dfda732d83cf469140d4adad799470206220ee3828dc6146bda5c8",
+    "registration.json": "27032a261d9aa7a9d5abe6c251577f5ffedff34dd05d0969db378073d262c4e1",
+    "result.json": "4797ba6109c9ecdb16d616a55a38078303b036c6c695f560901abfda0ee71012"
+  },
+  "torch_version": "2.15.0",
+  "uncertainty_target": "training_seed_variation_conditional_on_fixed_benchmark"
+}

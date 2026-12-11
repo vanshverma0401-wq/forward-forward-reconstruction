@@ -1,0 +1,15 @@
+{
+  "purpose": "validation_only_pilot",
+  "dataset": "mnist",
+  "arms": ["ff_matched", "amsga", "amsga_local"],
+  "seeds": [9001],
+  "hidden_sizes": [600, 600, 500],
+  "epochs": 3,
+  "lr": 0.04,
+  "threshold": 2.0,
+  "batch_size": 50000,
+  "train_limit": 50000,
+  "validation_limit": 256,
+  "device": "mps",
+  "evaluation_batch_size": 128
+}

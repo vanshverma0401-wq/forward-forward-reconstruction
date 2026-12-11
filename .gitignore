@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+sources/local/
+data/raw/
+data/processed/
+artifacts/

@@ -1,0 +1,42 @@
+{
+  "changed_predictions": 0,
+  "checkpoint_count": 30,
+  "conditions": [
+    {
+      "batch_size": 128,
+      "name": "original_128",
+      "order": "original"
+    },
+    {
+      "batch_size": 128,
+      "name": "shuffled_128",
+      "order": "shuffled"
+    },
+    {
+      "batch_size": 32,
+      "name": "original_32",
+      "order": "original"
+    },
+    {
+      "batch_size": 32,
+      "name": "shuffled_32",
+      "order": "shuffled"
+    },
+    {
+      "batch_size": 512,
+      "name": "original_512",
+      "order": "original"
+    },
+    {
+      "batch_size": 512,
+      "name": "shuffled_512",
+      "order": "shuffled"
+    }
+  ],
+  "interpretation": "Observed validation prediction stability for the audited checkpoints/conditions. Raw full-AMSGA scores can change with batch companions; no universal invariance claim.",
+  "official_test_accessed_in_audit": false,
+  "schema": "ff-study-public-batch-audit-summary-v1",
+  "source_audit_sha256": "7ae0fb0212d21dabd8c68708312d4085a54191edf096d80ad07cb8c8e47d9c1f",
+  "source_partition": "original_validation",
+  "total_conditions": 180
+}

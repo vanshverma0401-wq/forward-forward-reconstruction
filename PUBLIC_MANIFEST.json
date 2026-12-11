@@ -1,0 +1,228 @@
+{
+  "excluded": [
+    "raw datasets",
+    "weights",
+    "per-image arrays",
+    "original manuscript archives",
+    "private correspondence",
+    "execution logs",
+    "local paths",
+    "manuscripts and PDF reports"
+  ],
+  "files": [
+    {
+      "bytes": 138,
+      "path": ".gitignore",
+      "sha256": "2e0cdef320e978cfdc0f1ad64533ba84aa04e19a7f310a0630b3c843c7dc7fa8"
+    },
+    {
+      "bytes": 4180,
+      "path": "ANALYSIS_PLAN.md",
+      "sha256": "0f731d1eae71bd5d92141117b08a017880e2255c813f1edb941dce2e6fa1df31"
+    },
+    {
+      "bytes": 1068,
+      "path": "LICENSE",
+      "sha256": "d7cb8e110dafa12041a80fc3eaf8c2972eff701b9504bb83f5a18bd8c3c9d441"
+    },
+    {
+      "bytes": 461,
+      "path": "Makefile",
+      "sha256": "6ea6b02c8d965d2fdfa7bc0c0b9c53dbf667f0b25b7355d0a56b74d11498f205"
+    },
+    {
+      "bytes": 4547,
+      "path": "README.md",
+      "sha256": "cd42fcc5bed935f548fa5dad2d5a00a1ed0b44ec713fea1f2e9a10b246df36b9"
+    },
+    {
+      "bytes": 350,
+      "path": "configs/pilot-baseline-learning-mnist.json",
+      "sha256": "83b0dac39a6bb291b5e11f94fde061a047e85fdf05954ed50e3aa2e0cb013b9b"
+    },
+    {
+      "bytes": 349,
+      "path": "configs/pilot-fashion-full-size.json",
+      "sha256": "6db972b73f9f1b4231b2edf9ff8481362072e6515da2cff4bda38741814eb2b9"
+    },
+    {
+      "bytes": 341,
+      "path": "configs/pilot-full-size.json",
+      "sha256": "17ff08bac65a4226a42bfad0e3230a3900555efcec373caef439134053612aef"
+    },
+    {
+      "bytes": 344,
+      "path": "configs/pilot-learning-mnist.json",
+      "sha256": "9e083e6ab4b38d6255fd77c6e4cca33d23f90a14ed3f56a36b41ce3c1177f9c3"
+    },
+    {
+      "bytes": 331,
+      "path": "configs/pilot-smoke.json",
+      "sha256": "65a530f499f82ea7e133c0ddd5feb2693bff1c151db88118eb7b5b0f2a9a2695"
+    },
+    {
+      "bytes": 394,
+      "path": "configs/primary-fashion-mnist.json",
+      "sha256": "bc00c1b9b9c13af522cef42e2218e9e0e889e1ec0a967841f2c77162480cfe62"
+    },
+    {
+      "bytes": 386,
+      "path": "configs/primary-mnist.json",
+      "sha256": "bd24b7650d9baf4752f4a98b890f55212119b23dfc984e1e0090cccf25036a26"
+    },
+    {
+      "bytes": 488,
+      "path": "docs/contributions.md",
+      "sha256": "70bd21e98ae84be5ccad3151f20f118cc1ded9e69d71235f0328084716f48597"
+    },
+    {
+      "bytes": 6531,
+      "path": "docs/reconstruction-decisions.md",
+      "sha256": "762238c3f471b572b151901768be11191daacf3e605190135abe2ac2b152d164"
+    },
+    {
+      "bytes": 3223,
+      "path": "docs/release-validation-2026-12-11.md",
+      "sha256": "bca7f4e8bf59bc63bc927524b42e3af3c44527ea643c4ee5afb44466ce95062e"
+    },
+    {
+      "bytes": 4127,
+      "path": "docs/reproduction.md",
+      "sha256": "5f7f58e45f059c640718a71711a68a26c6660455de39af35079b104ceacbfbf4"
+    },
+    {
+      "bytes": 1178,
+      "path": "docs/reuse-and-provenance.md",
+      "sha256": "31fca6df825fcb8c1e0177205ca1f0b41d73d489da1d4184a0176a98b95ef606"
+    },
+    {
+      "bytes": 1312,
+      "path": "docs/source-provenance.md",
+      "sha256": "2c32f5072b1232c7cd2052ab2d9fb6a841905fe4fa07487b2670381b0ba3c55f"
+    },
+    {
+      "bytes": 2254,
+      "path": "docs/studio-pretest-amendment-2026-12-07.md",
+      "sha256": "a8d7f51cc56a2d4443b3db60f314ebfe9472bc2ce5d15f84ee7e02c18a57c7d9"
+    },
+    {
+      "bytes": 1442,
+      "path": "docs/verification.md",
+      "sha256": "41df9ad7b1b735068a3d7ea0a25871faa8db692531266cbda3775e30cf086fcb"
+    },
+    {
+      "bytes": 704,
+      "path": "pyproject.toml",
+      "sha256": "91c411e9006cc8d6b7315965e0d66e5494344ae70da67f3eaf02764af45f881f"
+    },
+    {
+      "bytes": 3016,
+      "path": "results/official-test-2026-12-07/README.md",
+      "sha256": "cac069690c6bd5ccbcd9a910704e644c2d15655320eeab9ab6a6d39f69341258"
+    },
+    {
+      "bytes": 6101,
+      "path": "results/official-test-2026-12-07/accuracies.csv",
+      "sha256": "f4250affbc87cc19f02ad5f691e50355dfc18c63945ace132b0b48048c0cf47b"
+    },
+    {
+      "bytes": 1093,
+      "path": "results/official-test-2026-12-07/batch-audit-summary.json",
+      "sha256": "f929027a8aa768f7203d7c5438c23445a6171747200938441660c939e89f2dd7"
+    },
+    {
+      "bytes": 1248,
+      "path": "results/official-test-2026-12-07/paired_effects.csv",
+      "sha256": "29a906de8c9de2007c424cc9d7261586f5df43e0612bb3ea129c29c4bbc7df75"
+    },
+    {
+      "bytes": 9436,
+      "path": "results/official-test-2026-12-07/summary.json",
+      "sha256": "8d5105d02ba8e04390ae5b758b7de7047d0568b8e506b3b4daa10c9b6a7dc509"
+    },
+    {
+      "bytes": 3100,
+      "path": "scripts/train_registered.py",
+      "sha256": "1037072b146d5c452ba463bc202a587a8caf937fd72fdca62cfc5f169312a566"
+    },
+    {
+      "bytes": 71,
+      "path": "src/ff_study/__init__.py",
+      "sha256": "0aaea1d49eaa638632ab86f59970112bf1573b0be6e927c435587bcbeaf2d7d6"
+    },
+    {
+      "bytes": 3597,
+      "path": "src/ff_study/cli.py",
+      "sha256": "f84774738fee3b6796663ad9894cb834c86830f20a851dc912aee76506ff98a2"
+    },
+    {
+      "bytes": 17741,
+      "path": "src/ff_study/confirmatory.py",
+      "sha256": "dba369b3fa6189b314d22f8e6f93783bb82f4d648e785f1b62368d4485b876b9"
+    },
+    {
+      "bytes": 6091,
+      "path": "src/ff_study/data.py",
+      "sha256": "a761b99815531b7754166b1fd5e43caeb0256d56d25dae552939607a36e4983a"
+    },
+    {
+      "bytes": 15173,
+      "path": "src/ff_study/model.py",
+      "sha256": "41fadc7d0f0fd360e96eb7aabc71812d9a1a5535f37e38a390bfccda8cb57861"
+    },
+    {
+      "bytes": 1890,
+      "path": "src/ff_study/records.py",
+      "sha256": "61fd9539c226600dda69b936678ff559502d318e92eed5f9468607f0419fdec6"
+    },
+    {
+      "bytes": 16281,
+      "path": "src/ff_study/runner.py",
+      "sha256": "396a8857e2f9a9b09aea6a75077ba02d22c7a16373c94df6591bbfb61b767d3e"
+    },
+    {
+      "bytes": 8517,
+      "path": "src/ff_study/scoring.py",
+      "sha256": "65a4f306dcc442a15bc5907492b37c593397c10dcaef687abc2356d43fbeaaab"
+    },
+    {
+      "bytes": 673,
+      "path": "tests/test_cli.py",
+      "sha256": "305c866b84b1e61cb308b9a2717e1ef2835ae9caf492efdadc7e36dd77c71ff8"
+    },
+    {
+      "bytes": 15853,
+      "path": "tests/test_confirmatory.py",
+      "sha256": "6449c2435d5ef2be53677ca20544463ccaa955a1506fa41dcca53b37944bf100"
+    },
+    {
+      "bytes": 4868,
+      "path": "tests/test_data.py",
+      "sha256": "b6d75107d3e09c7067505fe89a4de23fc8104343e407bdf2301203e22fca2807"
+    },
+    {
+      "bytes": 9603,
+      "path": "tests/test_model.py",
+      "sha256": "27ffb081af33d8932b57bbd75543efb1b8e78bfbe148f82a05097358b3b2aa50"
+    },
+    {
+      "bytes": 1953,
+      "path": "tests/test_records.py",
+      "sha256": "df60c0e1b5c6db4615267051fded4422732d05b30f4d33c5fd612cd81b31367d"
+    },
+    {
+      "bytes": 14434,
+      "path": "tests/test_runner.py",
+      "sha256": "70d3426552ddf68ce91f4501fa9fa9d83b65c9a963643bc937f2863abe092356"
+    },
+    {
+      "bytes": 82132,
+      "path": "uv.lock",
+      "sha256": "4999af8d33024a1bc377b533775b32e41daaed8f8947386cd153ae2545d0f983"
+    }
+  ],
+  "license": "MIT for original reconstruction code, tests and scripts; dependency and referenced-work terms retained",
+  "manifest_self_included": false,
+  "schema": "ff-study-public-manifest-v1",
+  "scope": "Independent reconstruction code and derived numerical evidence"
+}
