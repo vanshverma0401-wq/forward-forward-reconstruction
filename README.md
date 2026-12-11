@@ -1,6 +1,6 @@
 # Forward-Forward reconstruction and controlled evaluation
 
-This independent reconstruction tests whether AMSGA improves on matched Forward-Forward controls on MNIST and Fashion-MNIST using 30 frozen fits and paired seeds 0-4. Full AMSGA differed from matched FF by -3.310 percentage points on MNIST and -2.696 on Fashion-MNIST. A written report of this re-evaluation is in preparation. [Evidence and methods for the report in preparation](results/official-test-2026-12-07/README.md).
+This independent reconstruction tests whether AMSGA improves on matched Forward-Forward controls on MNIST and Fashion-MNIST using 30 frozen fits and paired seeds 0-4. Full AMSGA differed from matched FF by -3.310 percentage points on MNIST and -2.696 on Fashion-MNIST. A validation-led follow-up, declared before test access, found that AMSGA-local beat matched FF on all five seed pairs on both datasets (+2.248 points on MNIST, +1.924 on Fashion-MNIST). A written report of this re-evaluation is in preparation. [Evidence and methods for the report in preparation](results/official-test-2026-12-07/README.md).
 
 ## Run the code
 

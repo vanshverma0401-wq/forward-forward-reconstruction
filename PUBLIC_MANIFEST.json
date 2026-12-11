@@ -31,9 +31,9 @@
       "sha256": "6ea6b02c8d965d2fdfa7bc0c0b9c53dbf667f0b25b7355d0a56b74d11498f205"
     },
     {
-      "bytes": 4547,
+      "bytes": 4734,
       "path": "README.md",
-      "sha256": "cd42fcc5bed935f548fa5dad2d5a00a1ed0b44ec713fea1f2e9a10b246df36b9"
+      "sha256": "6cbe41c46e2b1dc3a9fbde17b41b3f80b8d2fa585fdf4ca2613eef5ba6858f64"
     },
     {
       "bytes": 350,
@@ -81,9 +81,9 @@
       "sha256": "762238c3f471b572b151901768be11191daacf3e605190135abe2ac2b152d164"
     },
     {
-      "bytes": 3223,
+      "bytes": 3211,
       "path": "docs/release-validation-2026-12-11.md",
-      "sha256": "bca7f4e8bf59bc63bc927524b42e3af3c44527ea643c4ee5afb44466ce95062e"
+      "sha256": "9e69f3d2306ab192c2572d6641e8ac6b0e9fc6797a3c89cbaf8555eb48981ad5"
     },
     {
       "bytes": 4127,
